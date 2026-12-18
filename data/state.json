@@ -2,9 +2,9 @@
   "book": "المستشرقون - نجيب العقيقي (الطبعة الثالثة، دار المعارف، 1964م)",
   "source_epub": "150937.epub",
   "total_pages": 1117,
-  "last_processed_seq_index": 200,
+  "last_processed_seq_index": 400,
   "last_processed_volume": 1,
-  "last_processed_page": 205,
+  "last_processed_page": 405,
   "batches_completed": [
     {
       "batch": 1,
@@ -96,8 +96,99 @@
       "seq_end": 200,
       "printed_range": "ج1 ص190 - ج1 ص205",
       "mentions_found": 14
+    },
+    {
+      "batch": 14,
+      "seq_start": 201,
+      "seq_end": 218,
+      "printed_range": "ج1 ص206 - ج1 ص223",
+      "mentions_found": 45
+    },
+    {
+      "batch": 15,
+      "seq_start": 219,
+      "seq_end": 233,
+      "printed_range": "ج1 ص224 - ج1 ص238",
+      "mentions_found": 62
+    },
+    {
+      "batch": 16,
+      "seq_start": 234,
+      "seq_end": 248,
+      "printed_range": "ج1 ص239 - ج1 ص253",
+      "mentions_found": 80
+    },
+    {
+      "batch": 17,
+      "seq_start": 249,
+      "seq_end": 263,
+      "printed_range": "ج1 ص254 - ج1 ص268",
+      "mentions_found": 95
+    },
+    {
+      "batch": 18,
+      "seq_start": 264,
+      "seq_end": 277,
+      "printed_range": "ج1 ص269 - ج1 ص282",
+      "mentions_found": 70
+    },
+    {
+      "batch": 19,
+      "seq_start": 278,
+      "seq_end": 292,
+      "printed_range": "ج1 ص283 - ج1 ص297",
+      "mentions_found": 88
+    },
+    {
+      "batch": 20,
+      "seq_start": 293,
+      "seq_end": 307,
+      "printed_range": "ج1 ص298 - ج1 ص312",
+      "mentions_found": 91
+    },
+    {
+      "batch": 21,
+      "seq_start": 308,
+      "seq_end": 321,
+      "printed_range": "ج1 ص313 - ج1 ص326",
+      "mentions_found": 119
+    },
+    {
+      "batch": 22,
+      "seq_start": 322,
+      "seq_end": 336,
+      "printed_range": "ج1 ص327 - ج1 ص341",
+      "mentions_found": 56
+    },
+    {
+      "batch": 23,
+      "seq_start": 337,
+      "seq_end": 351,
+      "printed_range": "ج1 ص342 - ج1 ص356",
+      "mentions_found": 47
+    },
+    {
+      "batch": 24,
+      "seq_start": 352,
+      "seq_end": 366,
+      "printed_range": "ج1 ص357 - ج1 ص371",
+      "mentions_found": 26
+    },
+    {
+      "batch": 25,
+      "seq_start": 367,
+      "seq_end": 380,
+      "printed_range": "ج1 ص372 - ج1 ص385",
+      "mentions_found": 67
+    },
+    {
+      "batch": 26,
+      "seq_start": 381,
+      "seq_end": 400,
+      "printed_range": "ج1 ص386 - ج1 ص405",
+      "mentions_found": 147
     }
   ],
-  "total_raw_mentions": 94,
-  "stage": "stage_3_in_progress_200_pages"
+  "total_raw_mentions": 1087,
+  "stage": "stage_3_in_progress_400_pages"
 }
