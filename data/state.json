@@ -1,0 +1,103 @@
+{
+  "book": "المستشرقون - نجيب العقيقي (الطبعة الثالثة، دار المعارف، 1964م)",
+  "source_epub": "150937.epub",
+  "total_pages": 1117,
+  "last_processed_seq_index": 200,
+  "last_processed_volume": 1,
+  "last_processed_page": 205,
+  "batches_completed": [
+    {
+      "batch": 1,
+      "seq_start": 1,
+      "seq_end": 17,
+      "printed_range": "ج1 ص1 - ج1 ص22",
+      "mentions_found": 0
+    },
+    {
+      "batch": 2,
+      "seq_start": 18,
+      "seq_end": 34,
+      "printed_range": "ج1 ص23 - ج1 ص39",
+      "mentions_found": 1
+    },
+    {
+      "batch": 3,
+      "seq_start": 35,
+      "seq_end": 50,
+      "printed_range": "ج1 ص40 - ج1 ص55",
+      "mentions_found": 1
+    },
+    {
+      "batch": 4,
+      "seq_start": 51,
+      "seq_end": 65,
+      "printed_range": "ج1 ص56 - ج1 ص70",
+      "mentions_found": 0
+    },
+    {
+      "batch": 5,
+      "seq_start": 66,
+      "seq_end": 80,
+      "printed_range": "ج1 ص71 - ج1 ص85",
+      "mentions_found": 2
+    },
+    {
+      "batch": 6,
+      "seq_start": 81,
+      "seq_end": 94,
+      "printed_range": "ج1 ص86 - ج1 ص99",
+      "mentions_found": 2
+    },
+    {
+      "batch": 7,
+      "seq_start": 95,
+      "seq_end": 108,
+      "printed_range": "ج1 ص100 - ج1 ص113",
+      "mentions_found": 0
+    },
+    {
+      "batch": 8,
+      "seq_start": 109,
+      "seq_end": 123,
+      "printed_range": "ج1 ص114 - ج1 ص128",
+      "mentions_found": 2
+    },
+    {
+      "batch": 9,
+      "seq_start": 124,
+      "seq_end": 138,
+      "printed_range": "ج1 ص129 - ج1 ص143",
+      "mentions_found": 3
+    },
+    {
+      "batch": 10,
+      "seq_start": 139,
+      "seq_end": 153,
+      "printed_range": "ج1 ص144 - ج1 ص158",
+      "mentions_found": 11
+    },
+    {
+      "batch": 11,
+      "seq_start": 154,
+      "seq_end": 168,
+      "printed_range": "ج1 ص159 - ج1 ص173",
+      "mentions_found": 41
+    },
+    {
+      "batch": 12,
+      "seq_start": 169,
+      "seq_end": 184,
+      "printed_range": "ج1 ص174 - ج1 ص189",
+      "mentions_found": 17
+    },
+    {
+      "batch": 13,
+      "seq_start": 185,
+      "seq_end": 200,
+      "printed_range": "ج1 ص190 - ج1 ص205",
+      "mentions_found": 14
+    }
+  ],
+  "total_raw_mentions": 94,
+  "stage": "stage_3_in_progress_200_pages"
+}
