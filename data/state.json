@@ -2,9 +2,9 @@
   "book": "المستشرقون - نجيب العقيقي (الطبعة الثالثة، دار المعارف، 1964م)",
   "source_epub": "150937.epub",
   "total_pages": 1117,
-  "last_processed_seq_index": 400,
-  "last_processed_volume": 1,
-  "last_processed_page": 405,
+  "last_processed_seq_index": 826,
+  "last_processed_volume": 2,
+  "last_processed_page": 851,
   "batches_completed": [
     {
       "batch": 1,
@@ -187,8 +187,36 @@
       "seq_end": 400,
       "printed_range": "ج1 ص386 - ج1 ص405",
       "mentions_found": 147
+    },
+    {
+      "batch": 27,
+      "seq_start": 401,
+      "seq_end": 506,
+      "printed_range": "ج2 ص421 - ج2 ص531",
+      "mentions_found": 289
+    },
+    {
+      "batch": 28,
+      "seq_start": 507,
+      "seq_end": 612,
+      "printed_range": "ج2 ص532 - ج2 ص637",
+      "mentions_found": 412
+    },
+    {
+      "batch": 29,
+      "seq_start": 613,
+      "seq_end": 718,
+      "printed_range": "ج2 ص638 - ج2 ص743",
+      "mentions_found": 252
+    },
+    {
+      "batch": 30,
+      "seq_start": 719,
+      "seq_end": 826,
+      "printed_range": "ج2 ص744 - ج2 ص851",
+      "mentions_found": 580
     }
   ],
-  "total_raw_mentions": 1087,
-  "stage": "stage_3_in_progress_400_pages"
+  "total_raw_mentions": 2620,
+  "stage": "stage_3_in_progress_826_pages_vol2_complete"
 }
