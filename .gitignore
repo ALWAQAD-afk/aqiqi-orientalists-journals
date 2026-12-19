@@ -2,7 +2,9 @@
 150937.epub
 data/pages.jsonl
 
-# ملفات بايثون المؤقتة
+# ملفات بايثون والملفات الوسيطة المؤقتة
 __pycache__/
 *.py[cod]
 *$py.class
+similarity_report.txt
+plan.json
