@@ -2,9 +2,9 @@
   "book": "المستشرقون - نجيب العقيقي (الطبعة الثالثة، دار المعارف، 1964م)",
   "source_epub": "150937.epub",
   "total_pages": 1117,
-  "last_processed_seq_index": 826,
-  "last_processed_volume": 2,
-  "last_processed_page": 851,
+  "last_processed_seq_index": 1117,
+  "last_processed_volume": 3,
+  "last_processed_page": 1166,
   "batches_completed": [
     {
       "batch": 1,
@@ -215,8 +215,29 @@
       "seq_end": 826,
       "printed_range": "ج2 ص744 - ج2 ص851",
       "mentions_found": 580
+    },
+    {
+      "batch": 31,
+      "seq_start": 827,
+      "seq_end": 923,
+      "printed_range": "ج3 ص871 - ج3 ص972",
+      "mentions_found": 357
+    },
+    {
+      "batch": 32,
+      "seq_start": 924,
+      "seq_end": 1020,
+      "printed_range": "ج3 ص973 - ج3 ص1069",
+      "mentions_found": 389
+    },
+    {
+      "batch": 33,
+      "seq_start": 1021,
+      "seq_end": 1117,
+      "printed_range": "ج3 ص1070 - ج3 ص1166",
+      "mentions_found": 525
     }
   ],
-  "total_raw_mentions": 2620,
-  "stage": "stage_3_in_progress_826_pages_vol2_complete"
+  "total_raw_mentions": 3891,
+  "stage": "stage_3_complete_1117_pages_vol3_complete"
 }
