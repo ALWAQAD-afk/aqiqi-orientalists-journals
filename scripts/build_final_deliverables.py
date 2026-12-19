@@ -390,7 +390,13 @@ def build_docx(title: str, subtitle: str, intro_paragraphs: list[str], sections:
 # ============================================================================
 # 3. مولّد HTML التفاعلي المستقل (بلا إنترنت، RTL، بحث فوري وتصفية شاملة)
 # ============================================================================
-def build_html(master: dict, out_path: Path):
+def format_size(num_bytes: int) -> str:
+    if num_bytes >= 1024 * 1024:
+        return f"{num_bytes / (1024 * 1024):.1f} MB"
+    return f"{round(num_bytes / 1024)} KB"
+
+
+def build_html(master: dict, out_path: Path, docx_size: str = "372 KB", xlsx_size: str = "679 KB"):
     out_path.parent.mkdir(parents=True, exist_ok=True)
     journals = master["journals"]
 
@@ -722,6 +728,57 @@ def build_html(master: dict, out_path: Path):
   @media (max-width: 600px) {{
     .grid {{ grid-template-columns: 1fr; }}
   }}
+  .download-bar {{
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin: 16px 0 4px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }}
+  .download-title {{
+    font-weight: 700;
+    color: var(--ink);
+    font-size: 1rem;
+  }}
+  .download-actions {{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }}
+  .dl-btn {{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 600;
+    border: 1px solid var(--accent);
+    transition: background 0.15s, color 0.15s;
+  }}
+  .dl-btn.primary {{
+    background: var(--accent);
+    color: #fff;
+  }}
+  .dl-btn.primary:hover {{ background: #1a3747; }}
+  .dl-btn.outline {{
+    background: var(--accent-soft);
+    color: var(--accent);
+  }}
+  .dl-btn.outline:hover {{ background: #dce7ee; }}
+  .dl-size {{
+    font-size: 0.8rem;
+    opacity: 0.85;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }}
 </style>
 </head>
 <body>
@@ -733,6 +790,19 @@ def build_html(master: dict, out_path: Path):
 </header>
 
 <main class="wrap">
+  <section class="download-bar" aria-label="تحميل الفهارس الكاملة">
+    <div class="download-title">تحميل الفهارس الكاملة</div>
+    <div class="download-actions">
+      <a class="dl-btn primary" href="./downloads/journals_index_full.docx" download>
+        <span>تحميل نسخة الطباعة والمطالعة (Word — DOCX)</span>
+        <span class="dl-size">({docx_size})</span>
+      </a>
+      <a class="dl-btn outline" href="./downloads/journals_index_full.xlsx" download>
+        <span>تحميل جداول التصفية والتعقيب (Excel — XLSX)</span>
+        <span class="dl-size">({xlsx_size})</span>
+      </a>
+    </div>
+  </section>
   <section class="stats-bar">
     <div class="stat-box"><div class="stat-num" id="st-journals">0</div><div class="stat-lbl">دورية موحدة مطابقة</div></div>
     <div class="stat-box"><div class="stat-num" id="st-mentions">0</div><div class="stat-lbl">إجمالي الإحالات</div></div>
@@ -1483,7 +1553,12 @@ def main():
 
     # ---------------- بناء HTML ----------------
     html_path = OUTPUT_DIR / "journals_explorer.html"
-    build_html(master, html_path)
+    build_html(
+        master,
+        html_path,
+        docx_size=format_size(docx_path.stat().st_size),
+        xlsx_size=format_size(xlsx_path.stat().st_size),
+    )
     print(f"Generated HTML: {html_path} ({html_path.stat().st_size:,} bytes)")
 
 

@@ -1,5 +1,12 @@
 # كشّاف المجلات والدوريات في كتاب «المستشرقون» لنجيب العقيقي
 
+> **الموقع التفاعلي المباشر (GitHub Pages):**
+> [https://alwaqad-afk.github.io/aqiqi-orientalists-journals/](https://alwaqad-afk.github.io/aqiqi-orientalists-journals/)
+>
+> **روابط التحميل المباشر:**
+> - [تحميل نسخة الطباعة والمطالعة (Word — DOCX، 372 KB)](https://alwaqad-afk.github.io/aqiqi-orientalists-journals/downloads/journals_index_full.docx)
+> - [تحميل جداول التصفية والتعقيب (Excel — XLSX، 679 KB)](https://alwaqad-afk.github.io/aqiqi-orientalists-journals/downloads/journals_index_full.xlsx)
+
 فهرس علمي موحّد وجرد استيعابي لجميع المجلات والدوريات والنشرات والحوليات الاستشراقية والعلمية المذكورة في متن وهوامش كتاب **«المستشرقون»** لنجيب العقيقي، بأجزائه الثلاثة كاملةً.
 
 | البيان | التفاصيل |
@@ -107,6 +114,10 @@
 │   ├── build_journals_master.py         # تجميع البطاقات الموحدة للدوريات
 │   ├── build_final_deliverables.py      # توليد ملفات XLSX و DOCX و HTML النهائية
 │   └── verify_and_export.py             # سكربت التحقق الآلي من مواضع الصفحات
+├── docs/                                # مجلد النشر الحي عبر GitHub Pages
+│   ├── index.html                       # الكشّاف التفاعلي (نسخة من journals_explorer.html)
+│   ├── .nojekyll                        # تعطيل معالجة Jekyll لتسريع النشر
+│   └── downloads/                       # روابط التحميل المباشر (DOCX و XLSX)
 ├── archive/                             # العيّنة التجريبية الأولى وملفات المراحل الوسيطة
 ├── .gitignore
 └── README.md
