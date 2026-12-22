@@ -88,6 +88,13 @@ def main() -> int:
         action="store_true",
         help="Validate rescued bleed-over sub-entries (allow duplicate parent badawi id and subset word_count).",
     )
+    parser.add_argument(
+        "--skip-idx",
+        type=int,
+        action="append",
+        default=[],
+        help="Indices to exclude from expected sequential range (e.g. 222).",
+    )
     args = parser.parse_args()
 
     errors: list[str] = []
@@ -122,10 +129,13 @@ def main() -> int:
 
     expected_indices = None
     if args.start_idx is not None and args.end_idx is not None:
-        expected_indices = list(range(args.start_idx, args.end_idx + 1))
+        skip_set = set(args.skip_idx or [])
+        expected_indices = [
+            i for i in range(args.start_idx, args.end_idx + 1) if i not in skip_set
+        ]
         if len(entries) != len(expected_indices):
             errors.append(
-                f"Range count mismatch: got {len(entries)}, expected {len(expected_indices)} ({args.start_idx}..{args.end_idx})"
+                f"Range count mismatch: got {len(entries)}, expected {len(expected_indices)} ({args.start_idx}..{args.end_idx}, skip={sorted(skip_set)})"
             )
 
     match_counts: Counter[str] = Counter()
