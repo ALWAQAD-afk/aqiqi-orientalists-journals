@@ -83,6 +83,11 @@ def main() -> int:
     parser.add_argument("--end-idx", type=int, default=None)
     parser.add_argument("--badawi", type=Path, default=DEFAULT_BADAWI)
     parser.add_argument("--aqiqi", type=Path, default=DEFAULT_AQIQI)
+    parser.add_argument(
+        "--addendum",
+        action="store_true",
+        help="Validate rescued bleed-over sub-entries (allow duplicate parent badawi id and subset word_count).",
+    )
     args = parser.parse_args()
 
     errors: list[str] = []
@@ -190,10 +195,11 @@ def main() -> int:
                 )
             else:
                 bid = b_meta["id"]
-                if bid in seen_badawi_ids:
-                    errors.append(f"{prefix}: duplicate sources.badawi.id {bid}")
-                else:
-                    seen_badawi_ids.add(bid)
+                if not args.addendum:
+                    if bid in seen_badawi_ids:
+                        errors.append(f"{prefix}: duplicate sources.badawi.id {bid}")
+                    else:
+                        seen_badawi_ids.add(bid)
 
                 if expected_indices is not None and pos < len(expected_indices):
                     exp_bid = f"badawi_{expected_indices[pos]:03d}"
@@ -211,9 +217,19 @@ def main() -> int:
                         errors.append(
                             f"{prefix}: sources.badawi.sections mismatch: got {b_meta['sections']!r}, expected {exp_sec!r}"
                         )
-                    if b_meta["word_count"] != b_src["word_count"]:
+                    bwc = b_meta["word_count"]
+                    if args.addendum:
+                        if (
+                            not isinstance(bwc, int)
+                            or isinstance(bwc, bool)
+                            or not (0 < bwc <= b_src["word_count"])
+                        ):
+                            errors.append(
+                                f"{prefix}: addendum sources.badawi.word_count must satisfy 0 < wc <= {b_src['word_count']}, got {bwc!r}"
+                            )
+                    elif bwc != b_src["word_count"]:
                         errors.append(
-                            f"{prefix}: sources.badawi.word_count mismatch: got {b_meta['word_count']!r}, expected {b_src['word_count']!r}"
+                            f"{prefix}: sources.badawi.word_count mismatch: got {bwc!r}, expected {b_src['word_count']!r}"
                         )
 
             if not isinstance(a_meta, dict) or set(a_meta.keys()) != {
